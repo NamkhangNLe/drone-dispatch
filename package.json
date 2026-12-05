@@ -38,5 +38,25 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "cross-spawn": "7.1.1",
+    "proxy-addr": "2.0.8",
+    "websocket-driver": "0.8.3",
+    "webpack-dev-middleware": "7.4.6",
+    "node-forge": "1.4.4",
+    "body-parser": "1.20.9",
+    "source-map-js": "1.2.2",
+    "compression": "1.8.2",
+    "brace-expansion": "1.1.21",
+    "path-to-regexp": "0.1.13",
+    "braces": "3.0.3",
+    "filelist": {
+      "brace-expansion": "2.1.7"
+    },
+    "sucrase": {
+      "brace-expansion": "2.1.7"
+    },
+    "typescript": "5.4.5"
   }
 }
